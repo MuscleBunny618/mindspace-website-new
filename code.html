@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>MindSpace - Building Mental Strength for Gen Z</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#7f0df2",
+              "background-light": "#f7f5f8",
+              "background-dark": "#191022",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-300 dark:text-gray-300 antialiased">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<div class="flex flex-1 justify-center py-5">
+<div class="layout-content-container flex flex-col w-full max-w-5xl px-4 sm:px-10">
+<!-- TopNavBar -->
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-white/10 px-0 sm:px-10 py-3">
+<div class="flex items-center gap-4 text-white">
+<div class="size-6 text-primary">
+<span class="material-symbols-outlined text-3xl">psychology</span>
+</div>
+<h2 class="text-white text-xl font-bold leading-tight tracking-[-0.015em]">MindSpace</h2>
+</div>
+<div class="hidden md:flex flex-1 justify-end gap-8">
+<div class="flex items-center gap-9">
+<a class="text-white text-sm font-medium leading-normal" href="#features">Features</a>
+<a class="text-white text-sm font-medium leading-normal" href="#ai-data">AI &amp; Data</a>
+<a class="text-white text-sm font-medium leading-normal" href="#impact">Impact</a>
+<a class="text-white text-sm font-medium leading-normal" href="#team">Team</a>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-primary/90 transition-colors">
+<span class="truncate">Get Started</span>
+</button>
+</div>
+</header>
+<!-- HeroSection -->
+<main class="flex-1">
+<section class="text-center py-20 sm:py-32">
+<div class="flex min-h-[480px] flex-col gap-6 items-center justify-center p-4">
+<div class="flex flex-col gap-4 text-center">
+<h1 class="text-white text-4xl font-black leading-tight tracking-tight sm:text-6xl">
+                                        MindSpace: Building Mental Strength for Gen Z
+                                    </h1>
+<h2 class="text-gray-300 text-base font-normal leading-normal max-w-2xl mx-auto sm:text-lg">
+                                        An AI-powered platform promoting mental balance, awareness, and self-care for students and young professionals.
+                                    </h2>
+</div>
+<button class="mt-4 flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-12 px-6 bg-primary text-white text-base font-bold leading-normal tracking-[0.015em] hover:bg-primary/90 transition-colors">
+<span class="truncate">Start Your Wellness Journey</span>
+</button>
+</div>
+</section>
+<!-- FeatureSection -->
+<section class="flex flex-col gap-10 px-4 py-16 @container" id="features">
+<div class="flex flex-col gap-4">
+<h2 class="text-white tracking-tight text-[32px] font-bold leading-tight @[480px]:text-4xl @[480px]:font-black @[480px]:leading-tight @[480px]:tracking-[-0.033em] max-w-[720px]">
+                                    Features
+                                </h2>
+<p class="text-gray-300 text-base font-normal leading-normal max-w-[720px]">Explore the tools designed to help you understand and improve your mental well-being.</p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 p-0">
+<div class="flex flex-1 gap-4 rounded-lg border border-white/10 bg-white/5 p-4 flex-col hover:bg-white/10 transition-colors">
+<div class="text-primary"><span class="material-symbols-outlined text-3xl">pie_chart</span></div>
+<div class="flex flex-col gap-1">
+<h3 class="text-white text-base font-bold leading-tight">Mood Tracking</h3>
+<p class="text-gray-400 text-sm font-normal leading-normal">Log and understand your emotional patterns over time.</p>
+</div>
+</div>
+<div class="flex flex-1 gap-4 rounded-lg border border-white/10 bg-white/5 p-4 flex-col hover:bg-white/10 transition-colors">
+<div class="text-primary"><span class="material-symbols-outlined text-3xl">auto_awesome</span></div>
+<div class="flex flex-col gap-1">
+<h3 class="text-white text-base font-bold leading-tight">Personalized Recommendations</h3>
+<p class="text-gray-400 text-sm font-normal leading-normal">Receive AI-driven suggestions for articles, activities, and exercises.</p>
+</div>
+</div>
+<div class="flex flex-1 gap-4 rounded-lg border border-white/10 bg-white/5 p-4 flex-col hover:bg-white/10 transition-colors">
+<div class="text-primary"><span class="material-symbols-outlined text-3xl">timer</span></div>
+<div class="flex flex-col gap-1">
+<h3 class="text-white text-base font-bold leading-tight">Digital Detox Tools</h3>
+<p class="text-gray-400 text-sm font-normal leading-normal">Tools to help you disconnect and reduce screen time.</p>
+</div>
+</div>
+<div class="flex flex-1 gap-4 rounded-lg border border-white/10 bg-white/5 p-4 flex-col hover:bg-white/10 transition-colors">
+<div class="text-primary"><span class="material-symbols-outlined text-3xl">book</span></div>
+<div class="flex flex-col gap-1">
+<h3 class="text-white text-base font-bold leading-tight">Mind Journal</h3>
+<p class="text-gray-400 text-sm font-normal leading-normal">A private space to reflect, write, and organize your thoughts.</p>
+</div>
+</div>
+<div class="flex flex-1 gap-4 rounded-lg border border-white/10 bg-white/5 p-4 flex-col hover:bg-white/10 transition-colors">
+<div class="text-primary"><span class="material-symbols-outlined text-3xl">dashboard</span></div>
+<div class="flex flex-col gap-1">
+<h3 class="text-white text-base font-bold leading-tight">Wellness Dashboard</h3>
+<p class="text-gray-400 text-sm font-normal leading-normal">Visualize your progress and wellness journey at a glance.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- AI & Data Section -->
+<section class="flex flex-col gap-10 px-4 py-16 @container" id="ai-data">
+<div class="flex flex-col gap-4">
+<h2 class="text-white tracking-tight text-[32px] font-bold leading-tight @[480px]:text-4xl @[480px]:font-black @[480px]:leading-tight @[480px]:tracking-[-0.033em] max-w-[720px]">
+                                    AI &amp; Data: A Foundation of Trust
+                                </h2>
+<p class="text-gray-300 text-base font-normal leading-normal max-w-[720px]">
+                                    We use cutting-edge, ethical AI to provide you with meaningful insights. Your privacy and data security are our top priority.
+                                </p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 p-0">
+<div class="flex flex-1 gap-4 rounded-lg border border-white/10 bg-white/5 p-4 flex-col hover:bg-white/10 transition-colors">
+<div class="text-primary"><span class="material-symbols-outlined text-3xl">sentiment_satisfied</span></div>
+<div class="flex flex-col gap-1">
+<h3 class="text-white text-base font-bold leading-tight">Sentiment Analysis</h3>
+<p class="text-gray-400 text-sm font-normal leading-normal">Understands the emotional tone of your journal entries.</p>
+</div>
+</div>
+<div class="flex flex-1 gap-4 rounded-lg border border-white/10 bg-white/5 p-4 flex-col hover:bg-white/10 transition-colors">
+<div class="text-primary"><span class="material-symbols-outlined text-3xl">monitoring</span></div>
+<div class="flex flex-col gap-1">
+<h3 class="text-white text-base font-bold leading-tight">Activity Monitoring</h3>
+<p class="text-gray-400 text-sm font-normal leading-normal">Identifies patterns in your platform usage to help you build healthy habits.</p>
+</div>
+</div>
+<div class="flex flex-1 gap-4 rounded-lg border border-white/10 bg-white/5 p-4 flex-col hover:bg-white/10 transition-colors">
+<div class="text-primary"><span class="material-symbols-outlined text-3xl">lightbulb</span></div>
+<div class="flex flex-col gap-1">
+<h3 class="text-white text-base font-bold leading-tight">Smart Recommendations</h3>
+<p class="text-gray-400 text-sm font-normal leading-normal">Suggests relevant content and tools based on your unique needs.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Impact Section -->
+<section class="flex flex-col gap-10 px-4 py-16 @container" id="impact">
+<h2 class="text-white text-[32px] font-bold leading-tight tracking-tight">Our Impact: Aligning with SDG 3</h2>
+<div class="flex flex-col md:flex-row items-center gap-8">
+<div class="flex-1">
+<p class="text-gray-300 text-base leading-relaxed mb-4">
+                                        MindSpace is committed to promoting 'Good Health and Well-Being', one of the United Nations' Sustainable Development Goals (SDG 3). By providing accessible mental wellness tools, we aim to empower young individuals to take proactive steps towards a healthier mind, contributing to a global movement for better health outcomes for all.
+                                    </p>
+<div class="w-full bg-white/10 rounded-full h-4 dark:bg-white/10">
+<div class="bg-primary h-4 rounded-full" style="width: 75%"></div>
+</div>
+<p class="text-sm text-gray-400 mt-2">Projected positive impact on student well-being within the first year.</p>
+</div>
+<div class="flex-shrink-0">
+<img class="w-40 h-40 object-contain" data-alt="SDG 3 Logo for Good Health and Well-Being" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtwChsasHB0WQRwJ95iVF2NIWqF9NHDRJrq2QHva0Z_rLizcsWTI1CJf8jBr1Ia83Wz6MoReuhuAk6Ot-hXOQNyBMYBwB_GOZ_cNPIUbiiNsTuEQ8b3I-3vSVaWEAtW9eY4sNR2zunxewc5ypvEsBHGJk7jAY1js23fa8bUGdGmEkDFFWIrvLlqrdLrczVwhJZ1RAYgTLa3oiuWzknBy79XPNaTTnY_kELSTP1Wg76W5lR4GQOLUn_OVH4RwqnZk_kgJcWGvfm-MHN"/>
+</div>
+</div>
+</section>
+<!-- Team Section -->
+<section class="flex flex-col gap-10 px-4 py-16 @container" id="team">
+<div class="flex flex-col gap-4">
+<h2 class="text-white tracking-tight text-[32px] font-bold leading-tight @[480px]:text-4xl @[480px]:font-black @[480px]:leading-tight @[480px]:tracking-[-0.033em] max-w-[720px]">
+                                    Meet the Team
+                                </h2>
+<p class="text-gray-300 text-base font-normal leading-normal max-w-[720px]">The passionate students behind the MindSpace capstone project.</p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
+<div class="text-center group">
+<img class="mx-auto h-32 w-32 rounded-full object-cover border-2 border-transparent group-hover:border-primary transition-all duration-300" data-alt="Profile picture of Jane Doe" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCec1pRuktHCs6JyHDofu0yEQlZZ7Z56Q3ZtODgjZWFBm_utTEeCaVcYFLsfCQEkcDUpR-8ww_g1Cd6jF1b4WG4A4mKW0L-m5IsFiqm1wut_ZX_GoxyA38CH5XhJlCh3PnonYYvuXlAAnEd53t-dKAeJouVR_n5txkXxGhjgz6U49706TW7cIkXlo37OdPqW8c0ZfrKa4aaNVa0962vo802SouaSJPwvupG46mjzEcc61ssIwhhJKy5tZQhS-QXqKKyBBIkiuPCiQzC"/>
+<h3 class="mt-4 text-lg font-bold text-white">Jane Doe</h3>
+<p class="text-sm text-primary">Project Lead &amp; UX Designer</p>
+</div>
+<div class="text-center group">
+<img class="mx-auto h-32 w-32 rounded-full object-cover border-2 border-transparent group-hover:border-primary transition-all duration-300" data-alt="Profile picture of John Smith" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBtqtxgqYZ8j7nSKothcIdg0Sq0GXZFboedHr1tUqEG0iAMNi8iNv6RMzs_O1KFO5fst2yncNqvjcLNA-D0ldl7tFK6ETeIy_TLL60nUiDpnhwD26FYDRbY9HJYFnf-xsnitOde-cfFebCtsEtYP9w3ZaWP0wYXFFJxStbNC8brgusZfnHPe8X2Y574R7SnmgutaAGUW0ikpKUtKtE9Set_wTjbEPPmC5LSDktwyYh529gwYbKFBWt8hCdFFM_DQ_UqDtTk9q05vTf6"/>
+<h3 class="mt-4 text-lg font-bold text-white">John Smith</h3>
+<p class="text-sm text-primary">AI &amp; Backend Developer</p>
+</div>
+<div class="text-center group">
+<img class="mx-auto h-32 w-32 rounded-full object-cover border-2 border-transparent group-hover:border-primary transition-all duration-300" data-alt="Profile picture of Alex Ray" src="https://lh3.googleusercontent.com/aida-public/AB6AXuClLwWETHYnYZnZM0YsTcmiT2Yo5N0_QhJOxCoU4cIOXw66Q4GW2KSlbIfcaeHzujZmlfs6FqgY45YkAgfCn1DP9rJO-m4AQ8COGk6SOGzDTc-jJzFCxZDwHJkaaIUXRj54iExfllGy9tFqMPC2Qh23dyfzdMION74w5sZrPJidpPc69phrZd1QHsw6WLMJmHIFYFJ5slv3-pBdMJE1JPtmevnRa5SECsEmdqfdqpkV_Cvg4yG6JS1WqKJQogRt0QuhWuxtKMDemliM"/>
+<h3 class="mt-4 text-lg font-bold text-white">Alex Ray</h3>
+<p class="text-sm text-primary">Frontend Developer</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="border-t border-solid border-white/10 mt-20 py-8">
+<div class="flex flex-col sm:flex-row justify-between items-center gap-6">
+<div class="flex items-center gap-3">
+<div class="size-5 text-primary">
+<span class="material-symbols-outlined">psychology</span>
+</div>
+<p class="text-white text-sm font-medium">© 2024 MindSpace. A Capstone Project.</p>
+</div>
+<div class="flex items-center gap-6">
+<a class="text-gray-400 hover:text-white text-sm" href="#">Privacy Policy</a>
+<a class="text-gray-400 hover:text-white text-sm" href="#">Terms of Service</a>
+</div>
+</div>
+</footer>
+</div>
+</div>
+</div>
+</div>
+</body></html>
